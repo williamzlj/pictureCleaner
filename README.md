@@ -4,7 +4,7 @@ English | [简体中文](#简体中文)
 
 A single-file, offline tool that turns phone photos of paper into clean scans. It whitens the paper with a locally adaptive threshold while keeping red pen corrections and blue pen marks in their original colors, then lets you straighten, crop, erase, annotate and export to images or a multi-page PDF.
 
-**Live demo:** <https://williamzlj.github.io/pictureCleaner/> · **Download:** [latest release](https://github.com/williamzlj/pictureCleaner/releases/latest) · **Blog intro:** [picture-cleaner-intro.html](picture-cleaner-intro.html)
+**Live demo:** <https://williamzlj.github.io/pictureCleaner/> · **Download:** [latest release](https://github.com/williamzlj/pictureCleaner/releases/latest) · **Blog intro:** <https://williamzlj.github.io/pictureCleaner/>
 
 ## Why
 
@@ -103,7 +103,7 @@ Not really. The tool targets black-text-on-paper documents; color pages and spre
 
 一个单文件、可离线运行的图片去底灰工具：把手机拍的试卷、练习册洗成干净的白底扫描件，同时保留红笔批改、蓝笔圈画的原色，并支持透视校正、涂抹遮盖、文字标注与多页 PDF 导出。
 
-**在线使用：** <https://williamzlj.github.io/pictureCleaner/> · **下载：** [最新版本](https://github.com/williamzlj/pictureCleaner/releases/latest) · **产品介绍页：** [picture-cleaner-intro.html](picture-cleaner-intro.html)
+**在线使用：** <https://williamzlj.github.io/pictureCleaner/> · **下载：** [最新版本](https://github.com/williamzlj/pictureCleaner/releases/latest) · **产品介绍页：** <https://williamzlj.github.io/pictureCleaner/>
 
 ## 解决什么问题
 
